@@ -31,11 +31,11 @@ macOS GUI tool for generating searchable HTML disk catalogs with cross-disk sear
 
 ```text
 プロジェクトフォルダ/
-├── catalog_gui.py        # メインのGUIアプリケーション本体
-├── 起動スクリプト.command  # 仮想環境を有効化してGUIを起動するmacOS用シェルスクリプト
-└── catalogs/             # 生成されたHTMLカタログの保存先（自動作成）
+├── catalog_gui.py           # メインのGUIアプリケーション本体
+├── カタログツール起動.command  # 仮想環境を有効化してGUIを起動するmacOS用シェルスクリプト
+└── catalogs/                # 生成されたHTMLカタログの保存先（自動作成）
     ├── 00_全ディスク統合カタログ.html
-    ├── Documents_2/      # サブフォルダによる階層管理に対応（1階層まで）
+    ├── Documents_2/         # サブフォルダによる階層管理に対応（1階層まで）
     └── ...
 ```
 
